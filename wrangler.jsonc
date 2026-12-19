@@ -1,0 +1,12 @@
+// Cloudflare Workers (static assets only, no Worker script).
+// Deploy: connect this repo in Cloudflare > Workers & Pages > Create > Import a repository
+// (build command `npm run build`, deploy command `npx wrangler deploy`), or run
+// `npm run build && npx wrangler deploy` locally after `npx wrangler login`.
+{
+  "name": "halftone",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+e2e/out-*
+*.log
+.dbg/
+.wrangler
+public/models/isnet/
+packages/halftone-editor/models/

@@ -1,0 +1,63 @@
+{
+  "name": "halftone-editor",
+  "version": "0.2.0",
+  "description": "Layered image editing for the browser: open, adjust, filter, add text and shapes, mask, transform, undo and export PNG/JPEG/WebP/PSD and more. On-device background removal. The engine behind the Halftone photo editor.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/types/lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/lib/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./ops": {
+      "types": "./dist/types/lib/ops.d.ts",
+      "import": "./dist/ops.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "!dist/**/*.map",
+    "bin",
+    "models",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "sideEffects": false,
+  "keywords": [
+    "image",
+    "photo",
+    "editor",
+    "canvas",
+    "layers",
+    "filters",
+    "adjustments",
+    "psd",
+    "browser",
+    "background-removal",
+    "segmentation"
+  ],
+  "license": "MIT",
+  "author": "Hamza Kareem",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/s1mplyy/halftone.git",
+    "directory": "packages/halftone-editor"
+  },
+  "homepage": "https://github.com/s1mplyy/halftone/tree/main/packages/halftone-editor#readme",
+  "bugs": {
+    "url": "https://github.com/s1mplyy/halftone/issues"
+  },
+  "dependencies": {
+    "ag-psd": "^34.2.6",
+    "gifenc": "^1.0.3",
+    "onnxruntime-web": "^1.31.1",
+    "utif": "^3.1.0"
+  },
+  "bin": {
+    "halftone-models": "./bin/halftone-models.mjs"
+  }
+}
